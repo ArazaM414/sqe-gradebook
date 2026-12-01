@@ -1,13 +1,25 @@
-# sqe-gradebook
 # SQE GradeBook Application
 
-GradeBook ek simple Python application hai jo student records aur unke grades calculate karne ke liye use hoti hai.
+GradeBook is a simple Python application for maintaining student records and calculating grades.
 
-## Badges
-![Build Status](https://img.shields.io/badge/CI-Pending-yellow)
+## Project Status
+
+Project development has started. The repository is initialized, and the basic project overview and run instructions are documented here.
 
 ## Quick Start
-1. Clone repository:
+
+1. Clone the repository:
+
+   ```bash
    git clone https://github.com/ArazaM414/sqe-gradebook.git
-2. Test run karein:
+   ```
+
+2. Run the application:
+
+   ```bash
    python src/gradebook/gradebook.py
+   ```
+
+## Development
+
+Further features, validation, and tests will be added as development progresses.
